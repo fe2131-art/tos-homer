@@ -1,0 +1,64 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Homer image, latest stable release
+    # v26.12.1 (image tag v26.12.1; a dead simple static
+    # homepage/dashboard for your server, Apache-2.0,
+    # port 8080). This is the image the Homer project
+    # itself publishes on Docker Hub as b4bz/homer.
+    image: b4bz/homer:v26.12.1
+    container_name: __APP_ID__
+    hostname: homer
+    restart: unless-stopped
+    volumes:
+      # Official layout: the configuration directory is
+      # bind-mounted on /www/assets. On first start the
+      # entrypoint (INIT_ASSETS=1, the upstream default)
+      # installs the example config.yml and assets into
+      # this folder if no config.yml exists yet; edit
+      # config.yml in the TOS data folder to list your
+      # services. The folder must be writable by the
+      # container user (uid/gid 1000) for that first
+      # install. Back the folder up with the rest of the
+      # NAS data and keep it private: config.yml can
+      # contain API keys for Homer's smart cards.
+      - /Volume1/DockerAppData/__APP_ID__/data:/www/assets
+    # Web interface (Homer's lighttpd listens on port
+    # 8080 inside the container).
+    ports:
+      - "18138:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Upstream default, stated explicitly: install the
+      # example configuration and assets on first start
+      # when config.yml is missing.
+      - INIT_ASSETS=1
+    # No user: override — the image runs as its own
+    # built-in non-root user (uid/gid 1000) as upstream
+    # ships it. No command: override — the image
+    # Entrypoint installs default assets if needed and
+    # starts lighttpd on port 8080. No external database
+    # is needed: Homer is a static page generated from
+    # the single config.yml file. Homer has no login or
+    # authentication of its own and no credential or
+    # fixed secret is packaged: anyone who can reach the
+    # port can view the dashboard and the links on it,
+    # so the .lang says to use it only on a trusted LAN
+    # and not expose it beyond the LAN, in all 26
+    # languages.
+    healthcheck:
+      # Mirrors the image's built-in HEALTHCHECK
+      # (busybox wget spider of / on loopback); proxy
+      # variables are unset for this probe so they cannot
+      # divert it. -Y off also disables proxy use.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget --no-verbose -Y off --tries=1 --spider http://127.0.0.1:8080/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+x-app-meta:
+  web:
+    port: 18138
+    protocol: http

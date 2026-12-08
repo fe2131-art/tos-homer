@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Homer TOS 7 Docker application.
+# File name MUST be: homer.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer 是为 TerraMaster NAS 打造的开源静态主页仪表板：将您所有服务和应用的链接放在一个简单页面上，通过单个 YAML 配置文件进行配置，带有搜索、分组和智能卡片。基于 Homer 官方容器镜像打包（Apache-2.0 许可证），单个容器即是完整安装，无需外部数据库。首次启动时，示例 config.yml 会安装到 TOS 数据文件夹中；编辑该文件即可列出您的服务，并将其与 NAS 的其他数据一起备份并妥善保管，因为它可能包含智能卡片的 API 密钥。Homer 本身没有登录或身份验证：任何能访问该端口的人都可以查看仪表板及其链接，因此请仅在可信局域网中使用，不要暴露到局域网之外。"
+
+[zh-hk]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer 是為 TerraMaster NAS 打造的開源靜態主頁儀表板：將您所有服務和應用程式的連結放在一個簡單頁面上，透過單個 YAML 設定檔進行設定，帶有搜尋、分組和智能卡片。基於 Homer 官方容器映像打包（Apache-2.0 授權），單個容器即是完整安裝，無需外部資料庫。首次啟動時，範例 config.yml 會安裝到 TOS 資料資料夾中；編輯該檔案即可列出您的服務，並將其與 NAS 的其他資料一起備份並妥善保管，因為它可能包含智能卡片的 API 金鑰。Homer 本身沒有登入或身分驗證：任何能存取該連接埠的人都可以查看儀表板及其連結，因此請僅在可信區域網路中使用，不要暴露到區域網路之外。"
+
+[en-us]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer is an open-source static homepage dashboard for your TerraMaster NAS: keep links to all your services and apps on one simple page, configured from a single YAML file, with search, grouping and smart cards. Packaged from the official Homer container image (Apache-2.0 license), a single container is a complete installation with no external database needed. On first start an example config.yml is installed into the TOS data folder; edit that file to list your services, and back the folder up with the rest of your NAS data and keep it private, as it can contain API keys for smart cards. Homer has no login or authentication of its own: anyone who can reach the port can view the dashboard and its links, so use it only on a trusted LAN and do not expose it beyond the LAN."
+
+[ko-kr]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer는 TerraMaster NAS를 위한 오픈소스 정적 홈페이지 대시보드입니다. 모든 서비스와 앱 링크를 하나의 간단한 페이지에 모아 두고, 단일 YAML 파일로 구성하며, 검색, 그룹화, 스마트 카드를 제공합니다. Homer 공식 컨테이너 이미지(Apache-2.0 라이선스)로 패키징되었으며 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. 처음 시작하면 예제 config.yml이 TOS 데이터 폴더에 설치됩니다. 그 파일을 편집해 서비스를 나열하고, 스마트 카드용 API 키가 들어 있을 수 있으므로 폴더를 NAS의 나머지 데이터와 함께 백업하고 비공개로 유지하세요. Homer 자체에는 로그인이나 인증이 없습니다. 포트에 접근할 수 있는 누구나 대시보드와 링크를 볼 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 LAN 밖에 노출하지 마세요."
+
+[ja-jp]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer は TerraMaster NAS のためのオープンソースの静的ホームページダッシュボードです。すべてのサービスやアプリへのリンクを1つのシンプルなページにまとめ、単一の YAML ファイルで設定でき、検索・グループ化・スマートカードを備えています。Homer 公式コンテナイメージ（Apache-2.0 ライセンス）でパッケージングされ、単一コンテナで完結し、外部データベースは不要です。初回起動時にサンプルの config.yml が TOS データフォルダにインストールされます。そのファイルを編集してサービスを登録し、スマートカード用の API キーを含む場合があるため、フォルダは NAS の他のデータと一緒にバックアップし、非公開に保ってください。Homer 自体にログインや認証はありません。ポートに到達できる人は誰でもダッシュボードとリンクを閲覧できるため、信頼できる LAN 内でのみ使用し、LAN の外に公開しないでください。"
+
+[de-de]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer ist ein quelloffenes statisches Homepage-Dashboard für Ihr TerraMaster NAS: Behalten Sie Links zu allen Ihren Diensten und Apps auf einer einfachen Seite, konfiguriert über eine einzige YAML-Datei, mit Suche, Gruppierung und Smart Cards. Gepackt aus dem offiziellen Homer-Container-Image (Apache-2.0-Lizenz), ist ein einzelner Container eine vollständige Installation ohne externe Datenbank. Beim ersten Start wird eine Beispiel-config.yml in den TOS-Datenordner installiert; bearbeiten Sie diese Datei, um Ihre Dienste aufzulisten, und sichern Sie den Ordner mit den übrigen NAS-Daten und halten Sie ihn privat, da er API-Schlüssel für Smart Cards enthalten kann. Homer hat keine eigene Anmeldung oder Authentifizierung: Jeder, der den Port erreichen kann, kann das Dashboard und seine Links sehen. Verwenden Sie es daher nur in einem vertrauenswürdigen LAN und geben Sie es nicht außerhalb des LAN frei."
+
+[fr-fr]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer est un tableau de bord de page d'accueil statique open source pour votre NAS TerraMaster : gardez les liens vers tous vos services et applications sur une page simple, configurée depuis un seul fichier YAML, avec recherche, regroupement et cartes intelligentes. Empaqueté à partir de l'image de conteneur officielle de Homer (licence Apache-2.0), un seul conteneur constitue une installation complète, sans base de données externe. Au premier démarrage, un exemple de config.yml est installé dans le dossier de données TOS ; modifiez ce fichier pour lister vos services, et sauvegardez le dossier avec le reste de vos données NAS en le gardant privé, car il peut contenir des clés API pour les cartes intelligentes. Homer n'a ni connexion ni authentification propre : toute personne pouvant atteindre le port peut voir le tableau de bord et ses liens. Utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez pas au-delà du réseau local."
+
+[it-it]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer è una dashboard homepage statica open source per il tuo NAS TerraMaster: tieni i link a tutti i tuoi servizi e app su una pagina semplice, configurata da un singolo file YAML, con ricerca, raggruppamento e smart card. Confezionato dall'immagine container ufficiale di Homer (licenza Apache-2.0), un singolo container è un'installazione completa senza database esterno. Al primo avvio un config.yml di esempio viene installato nella cartella dati TOS; modifica quel file per elencare i tuoi servizi, ed esegui il backup della cartella con il resto dei dati del NAS mantenendola privata, poiché può contenere chiavi API per le smart card. Homer non ha login né autenticazione propri: chiunque possa raggiungere la porta può vedere la dashboard e i suoi link, quindi usalo solo su una LAN fidata e non esporlo oltre la LAN."
+
+[es-es]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer es un panel de página de inicio estática de código abierto para tu NAS TerraMaster: mantén los enlaces a todos tus servicios y aplicaciones en una página sencilla, configurada desde un único archivo YAML, con búsqueda, agrupación y tarjetas inteligentes. Empaquetado desde la imagen de contenedor oficial de Homer (licencia Apache-2.0), un solo contenedor es una instalación completa sin necesidad de base de datos externa. En el primer arranque se instala un config.yml de ejemplo en la carpeta de datos de TOS; edita ese archivo para enumerar tus servicios, y haz copia de seguridad de la carpeta con el resto de tus datos del NAS y mantenla privada, ya que puede contener claves API para las tarjetas inteligentes. Homer no tiene inicio de sesión ni autenticación propios: cualquiera que pueda llegar al puerto puede ver el panel y sus enlaces, así que úsalo solo en una LAN de confianza y no lo expongas fuera de la LAN."
+
+[hu-hu]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "A Homer egy nyílt forráskódú statikus kezdőlap-irányítópult a TerraMaster NAS-hoz: tartsa minden szolgáltatása és alkalmazása hivatkozásait egy egyszerű oldalon, egyetlen YAML-fájlból konfigurálva, kereséssel, csoportosítással és intelligens kártyákkal. A hivatalos Homer konténerképből csomagolva (Apache-2.0-licenc) egyetlen konténer teljes telepítést ad, külső adatbázis nélkül. Az első indításkor egy minta config.yml települ a TOS adatmappába; szerkessze ezt a fájlt a szolgáltatások felsorolásához, és készítsen biztonsági másolatot a mappáról a NAS többi adatával együtt, tartsa privátként, mivel intelligens kártyákhoz való API-kulcsokat tartalmazhat. A Homernek nincs saját bejelentkezése vagy hitelesítése: bárki, aki eléri a portot, láthatja az irányítópultot és hivatkozásait, ezért csak megbízható LAN-on használja, és ne tegye elérhetővé a LAN-on kívül."
+
+[pl-pl]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer to otwartoźródłowy statyczny pulpit strony startowej dla Twojego NAS TerraMaster: trzymaj linki do wszystkich usług i aplikacji na jednej prostej stronie, konfigurowanej z jednego pliku YAML, z wyszukiwaniem, grupowaniem i inteligentnymi kartami. Spakowany z oficjalnego obrazu kontenera Homer (licencja Apache-2.0), pojedynczy kontener to kompletna instalacja bez zewnętrznej bazy danych. Przy pierwszym uruchomieniu przykładowy config.yml jest instalowany w folderze danych TOS; edytuj ten plik, aby wymienić swoje usługi, i wykonaj kopię zapasową folderu wraz z resztą danych NAS, zachowując go jako prywatny, ponieważ może zawierać klucze API do inteligentnych kart. Homer nie ma własnego logowania ani uwierzytelniania: każdy, kto może dotrzeć do portu, może zobaczyć pulpit i jego linki, więc używaj go tylko w zaufanej sieci LAN i nie wystawiaj go poza LAN."
+
+[tr-tr]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer, TerraMaster NAS'ınız için açık kaynaklı statik bir ana sayfa panelidir: tüm hizmetlerinize ve uygulamalarınıza bağlantıları tek bir YAML dosyasından yapılandırılan basit bir sayfada tutun; arama, gruplandırma ve akıllı kartlar içerir. Resmi Homer kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0 lisansı); tek kapsayıcı, harici veritabanı gerekmeden eksiksiz bir kurulumdur. İlk başlatmada TOS veri klasörüne örnek bir config.yml kurulur; hizmetlerinizi listelemek için bu dosyayı düzenleyin ve akıllı kartlar için API anahtarları içerebileceğinden klasörü NAS verilerinizin geri kalanıyla birlikte yedekleyip gizli tutun. Homer'ın kendi oturum açma veya kimlik doğrulaması yoktur: bağlantı noktasına ulaşabilen herkes paneli ve bağlantılarını görebilir, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve LAN dışına açmayın."
+
+[ru-ru]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer — это статическая панель домашней страницы с открытым исходным кодом для вашего NAS TerraMaster: держите ссылки на все свои службы и приложения на одной простой странице, настраиваемой из одного YAML-файла, с поиском, группировкой и умными карточками. Упаковано из официального образа контейнера Homer (лицензия Apache-2.0); один контейнер — это полная установка без внешней базы данных. При первом запуске в папку данных TOS устанавливается пример config.yml; отредактируйте этот файл, чтобы перечислить свои службы, и делайте резервную копию папки вместе с остальными данными NAS и храните её приватно, так как она может содержать ключи API для умных карточек. У Homer нет собственного входа или аутентификации: любой, кто может достичь порта, может видеть панель и её ссылки, поэтому используйте его только в доверенной локальной сети и не открывайте за её пределы."
+
+[pt-pt]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "O Homer é um painel de página inicial estática de código aberto para o seu NAS TerraMaster: mantenha ligações para todos os seus serviços e aplicações numa página simples, configurada a partir de um único ficheiro YAML, com pesquisa, agrupamento e cartões inteligentes. Empacotado a partir da imagem de contentor oficial do Homer (licença Apache-2.0), um único contentor é uma instalação completa sem necessidade de base de dados externa. No primeiro arranque, um config.yml de exemplo é instalado na pasta de dados TOS; edite esse ficheiro para listar os seus serviços e faça cópia de segurança da pasta com o resto dos dados do NAS, mantendo-a privada, pois pode conter chaves API para cartões inteligentes. O Homer não tem início de sessão nem autenticação próprios: qualquer pessoa que consiga alcançar a porta pode ver o painel e as suas ligações, por isso use-o apenas numa LAN de confiança e não o exponha fora da LAN."
+
+[cs-cz]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer je statický dashboard domovské stránky s otevřeným zdrojovým kódem pro váš NAS TerraMaster: mějte odkazy na všechny své služby a aplikace na jedné jednoduché stránce, konfigurované z jednoho souboru YAML, s vyhledáváním, seskupováním a chytrými kartami. Zabalen z oficiálního kontejnerového obrazu Homer (licence Apache-2.0) je jeden kontejner kompletní instalací bez externí databáze. Při prvním spuštění se do datové složky TOS nainstaluje ukázkový config.yml; upravte tento soubor a uveďte své služby a složku zálohujte se zbytkem dat NAS a udržujte ji soukromou, protože může obsahovat klíče API pro chytré karty. Homer nemá vlastní přihlášení ani ověřování: každý, kdo dosáhne na port, může vidět dashboard a jeho odkazy, proto jej používejte pouze v důvěryhodné síti LAN a nevystavujte jej mimo LAN."
+
+[da-dk]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer er et open source statisk startside-dashboard til din TerraMaster NAS: Hold links til alle dine tjenester og apps på én enkel side, konfigureret fra en enkelt YAML-fil, med søgning, gruppering og smart cards. Pakket fra det officielle Homer-containerimage (Apache-2.0-licens) er en enkelt container en komplet installation uden ekstern database. Ved første start installeres en eksempel-config.yml i TOS-data-mappen; rediger den fil for at liste dine tjenester, og sikkerhedskopier mappen sammen med resten af dine NAS-data og hold den privat, da den kan indeholde API-nøgler til smart cards. Homer har ingen egen login eller godkendelse: Enhver, der kan nå porten, kan se dashboardet og dets links, så brug det kun på et betroet LAN, og udsæt det ikke uden for LAN'et."
+
+[nl-nl]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer is een open-source statisch homepage-dashboard voor uw TerraMaster NAS: houd links naar al uw diensten en apps op één eenvoudige pagina, geconfigureerd vanuit één YAML-bestand, met zoeken, groeperen en smart cards. Verpakt vanuit de officiële Homer-containerimage (Apache-2.0-licentie) is één container een complete installatie zonder externe database. Bij de eerste start wordt een voorbeeld-config.yml in de TOS-datamap geïnstalleerd; bewerk dat bestand om uw diensten op te sommen, en maak een back-up van de map met de rest van uw NAS-gegevens en houd deze privé, omdat deze API-sleutels voor smart cards kan bevatten. Homer heeft geen eigen login of authenticatie: iedereen die de poort kan bereiken, kan het dashboard en de links zien, dus gebruik het alleen op een vertrouwd LAN en stel het niet bloot buiten het LAN."
+
+[nb-no]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer er et statisk hjemmeside-dashbord med åpen kildekode for TerraMaster NAS-en din: Hold lenker til alle tjenestene og appene dine på én enkel side, konfigurert fra én YAML-fil, med søk, gruppering og smart cards. Pakket fra det offisielle Homer-containerbildet (Apache-2.0-lisens) er én container en komplett installasjon uten ekstern database. Ved første oppstart installeres en eksempel-config.yml i TOS-datamappen; rediger den filen for å liste tjenestene dine, og sikkerhetskopier mappen sammen med resten av NAS-dataene og hold den privat, siden den kan inneholde API-nøkler for smart cards. Homer har ingen egen innlogging eller autentisering: Alle som kan nå porten, kan se dashbordet og lenkene, så bruk det kun på et pålitelig LAN og ikke eksponer det utenfor LAN-et."
+
+[sv-se]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer är en statisk startsidedashboard med öppen källkod för din TerraMaster NAS: Håll länkar till alla dina tjänster och appar på en enkel sida, konfigurerad från en enda YAML-fil, med sökning, gruppering och smart cards. Paketerad från den officiella Homer-containerimagen (Apache-2.0-licens) är en enda container en komplett installation utan extern databas. Vid första start installeras en exempel-config.yml i TOS-datamappen; redigera den filen för att lista dina tjänster, och säkerhetskopiera mappen med resten av dina NAS-data och håll den privat, eftersom den kan innehålla API-nycklar för smart cards. Homer har ingen egen inloggning eller autentisering: Alla som kan nå porten kan se dashboarden och dess länkar, så använd den endast på ett betrott LAN och exponera den inte utanför LAN:et."
+
+[el-gr]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Το Homer είναι ένας στατικός πίνακας αρχικής σελίδας ανοιχτού κώδικα για το TerraMaster NAS σας: κρατήστε συνδέσμους προς όλες τις υπηρεσίες και εφαρμογές σας σε μία απλή σελίδα, διαμορφωμένη από ένα μόνο αρχείο YAML, με αναζήτηση, ομαδοποίηση και έξυπνες κάρτες. Συσκευασμένο από την επίσημη εικόνα container του Homer (άδεια Apache-2.0), ένα μόνο container είναι μια πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων. Στην πρώτη εκκίνηση ένα παράδειγμα config.yml εγκαθίσταται στον φάκελο δεδομένων TOS· επεξεργαστείτε αυτό το αρχείο για να καταχωρίσετε τις υπηρεσίες σας και δημιουργήστε αντίγραφο ασφαλείας του φακέλου μαζί με τα υπόλοιπα δεδομένα NAS, κρατώντας τον ιδιωτικό, καθώς μπορεί να περιέχει κλειδιά API για έξυπνες κάρτες. Το Homer δεν έχει δική του σύνδεση ή έλεγχο ταυτότητας: όποιος μπορεί να φτάσει στη θύρα μπορεί να δει τον πίνακα και τους συνδέσμους του, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε εκτός LAN."
+
+[ro-ro]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer este un tablou de bord static pentru pagina de pornire, cu sursă deschisă, pentru NAS-ul dvs. TerraMaster: păstrați legături către toate serviciile și aplicațiile dvs. pe o pagină simplă, configurată dintr-un singur fișier YAML, cu căutare, grupare și carduri inteligente. Ambalat din imaginea oficială de container Homer (licență Apache-2.0), un singur container este o instalare completă fără bază de date externă. La prima pornire, un config.yml exemplu este instalat în folderul de date TOS; editați acel fișier pentru a vă lista serviciile și faceți copie de rezervă folderului împreună cu restul datelor NAS și păstrați-l privat, deoarece poate conține chei API pentru carduri inteligente. Homer nu are autentificare proprie: oricine poate ajunge la port poate vedea tabloul de bord și legăturile sale, așa că folosiți-l doar într-un LAN de încredere și nu îl expuneți în afara LAN-ului."
+
+[th-th]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer คือแดชบอร์ดหน้าแรกแบบสแตติกโอเพนซอร์สสำหรับ NAS TerraMaster ของคุณ: เก็บลิงก์ไปยังบริการและแอปทั้งหมดของคุณไว้ในหน้าเรียบง่ายหน้าเดียว กำหนดค่าจากไฟล์ YAML ไฟล์เดียว พร้อมการค้นหา การจัดกลุ่ม และสมาร์ทการ์ด บรรจุจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการของ Homer (สัญญาอนุญาต Apache-2.0) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก เมื่อเริ่มครั้งแรก config.yml ตัวอย่างจะถูกติดตั้งลงในโฟลเดอร์ข้อมูล TOS แก้ไขไฟล์นั้นเพื่อแสดงบริการของคุณ และสำรองโฟลเดอร์พร้อมกับข้อมูล NAS ที่เหลือและเก็บไว้เป็นส่วนตัว เนื่องจากอาจมีคีย์ API สำหรับสมาร์ทการ์ด Homer ไม่มีการเข้าสู่ระบบหรือการยืนยันตัวตนของตัวเอง: ใครก็ตามที่เข้าถึงพอร์ตได้สามารถดูแดชบอร์ดและลิงก์ของมันได้ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดเผยออกนอก LAN"
+
+[vi-vn]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer là bảng điều khiển trang chủ tĩnh mã nguồn mở cho NAS TerraMaster của bạn: giữ các liên kết tới mọi dịch vụ và ứng dụng của bạn trên một trang đơn giản, được cấu hình từ một tệp YAML duy nhất, với tìm kiếm, nhóm và thẻ thông minh. Được đóng gói từ hình ảnh container chính thức của Homer (giấy phép Apache-2.0), một container duy nhất là bản cài đặt hoàn chỉnh mà không cần cơ sở dữ liệu bên ngoài. Khi khởi động lần đầu, một config.yml mẫu được cài vào thư mục dữ liệu TOS; hãy chỉnh sửa tệp đó để liệt kê các dịch vụ của bạn, và sao lưu thư mục cùng phần còn lại của dữ liệu NAS và giữ riêng tư, vì nó có thể chứa khóa API cho thẻ thông minh. Homer không có đăng nhập hay xác thực riêng: bất kỳ ai có thể truy cập cổng đều có thể xem bảng điều khiển và các liên kết của nó, vì vậy chỉ dùng trên LAN đáng tin cậy và không phơi bày ra ngoài LAN."
+
+[id-id]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer adalah dasbor beranda statis sumber terbuka untuk NAS TerraMaster Anda: simpan tautan ke semua layanan dan aplikasi Anda di satu halaman sederhana, dikonfigurasi dari satu berkas YAML, dengan pencarian, pengelompokan, dan kartu pintar. Dikemas dari image kontainer resmi Homer (lisensi Apache-2.0), satu kontainer adalah instalasi lengkap tanpa basis data eksternal. Pada start pertama, contoh config.yml dipasang ke folder data TOS; edit berkas itu untuk mendaftar layanan Anda, dan cadangkan folder bersama sisa data NAS Anda dan jaga tetap pribadi, karena dapat berisi kunci API untuk kartu pintar. Homer tidak memiliki login atau autentikasi sendiri: siapa pun yang dapat mencapai port dapat melihat dasbor dan tautannya, jadi gunakan hanya di LAN tepercaya dan jangan paparkan ke luar LAN."
+
+[ar-sa]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer هو لوحة تحكم صفحة رئيسية ثابتة مفتوحة المصدر لجهاز TerraMaster NAS الخاص بك: احتفظ بروابط جميع خدماتك وتطبيقاتك في صفحة بسيطة واحدة، مهيأة من ملف YAML واحد، مع البحث والتجميع والبطاقات الذكية. مُعبأ من صورة الحاوية الرسمية لـ Homer (ترخيص Apache-2.0)، حاوية واحدة هي تثبيت كامل دون الحاجة إلى قاعدة بيانات خارجية. عند أول تشغيل يُثبَّت config.yml نموذجي في مجلد بيانات TOS؛ حرّر ذلك الملف لسرد خدماتك، وانسخ المجلد احتياطيًا مع بقية بيانات NAS واحتفظ به خاصًا، إذ قد يحتوي على مفاتيح API للبطاقات الذكية. ليس لدى Homer تسجيل دخول أو مصادقة خاصة به: يمكن لأي شخص يصل إلى المنفذ رؤية لوحة التحكم وروابطها، لذا استخدمه فقط على شبكة LAN موثوقة ولا تعرّضه خارج الشبكة المحلية."
+
+[he-il]
+name = "Homer"
+auth = "__PUBLISHER__"
+descript = "Homer הוא לוח מחוונים סטטי של דף בית בקוד פתוח עבור ה-NAS TerraMaster שלך: שמור קישורים לכל השירותים והאפליקציות שלך בדף פשוט אחד, המוגדר מקובץ YAML יחיד, עם חיפוש, קיבוץ וכרטיסים חכמים. ארוז מתמונת המכולה הרשמית של Homer (רישיון Apache-2.0), מכולה אחת היא התקנה מלאה ללא מסד נתונים חיצוני. בהפעלה הראשונה מותקן config.yml לדוגמה בתיקיית הנתונים של TOS; ערוך קובץ זה כדי לרשום את השירותים שלך, וגבה את התיקייה עם שאר נתוני ה-NAS ושמור אותה פרטית, שכן היא עשויה להכיל מפתחות API לכרטיסים חכמים. ל-Homer אין כניסה או אימות משלו: כל מי שיכול להגיע לפורט יכול לראות את לוח המחוונים והקישורים שלו, לכן השתמש בו רק ברשת LAN מהימנה ואל תחשוף אותו מחוץ ל-LAN."
